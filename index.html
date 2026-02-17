@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ГЕЙмерские приколы | ТГК</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Навигация (обнови свой header) -->
+<header>
+    <div class="logo">ГЕЙМЕРСКИЕ <span>ПРИКОЛЫ</span></div>
+    <nav class="nav-menu">
+        <a href="#" class="nav-link active" onclick="showTab('main')">Главная</a>
+        <a href="#" class="nav-link" onclick="showTab('board')">Доска событий</a>
+        <a href="#" class="nav-link" onclick="showTab('library')">Различное чтиво</a>
+    </nav>
+    <a href="https://t.me/GamingJokesMemes" class="btn-join">Вступить в ТГ</a>
+              <div class="header-left">
+                <div class="terminal-time" id="liveTime">--:--:--</div>
+            </div>
+    </header>
+
+<!-- Секция "Доска событий" (по умолчанию скрыта) -->
+<section id="board-section" class="tab-content" style="display: none;">
+    <div class="board-container">
+        <h2 class="board-title">Доска <span>событий</span> ТГК</h2>
+        <div class="board-grid">
+            <!-- Розыгрыш -->
+            <div class="board-item contest">
+                <div class="badge">Розыгрыши и стримы на твиче.</div>
+                <h3>В нашем ТГ канале проходят розыгрыши на: игры, деньги, подарки и многое другое!</h3>
+                <p>Условия: быть подписанным на ТГ и быть активным в канале.
+                   Начали проводить стримы на твиче, ссылка на твич внизу сайта.
+                </p>
+            </div>
+            <!-- Черепашки -->
+            <div class="board-item turtles">
+                <div class="badge">Мульты</div>
+                <h3>Марафон Черепашек Ниндзя.</h3>
+                <p>Опубликовали начало 2 сезона. Приятного просмотра! (смотреть внизу сайта).</p>
+            </div>
+            <!-- Мем дня -->
+            <div class="board-item meme">
+                <div class="badge">Мем дня</div>
+                <div class="meme-placeholder">Тут мог быть твой мем</div>
+                <p>Залетай в канал, там жара!</p>
+            </div>
+            <!-- Ивент -->
+            <div class="board-item event">
+                <div class="badge">Важное</div>
+                <h3>Эксклюзивный контент!</h3>
+                <p>Добавили систему поддержки канала (смотреть внизу сайта). Собственные сайты для ТГ канала. В будущем возможны ТГ боты. Второй ютуб канал с другой тематикой:</p>
+                <a href="https://www.youtube.com/@SurvivalToTheLast" class="social-btn yt">YouTube</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Секция "Библиотека" (по умолчанию скрыта) -->
+<section id="library-section" class="tab-content" style="display: none;">
+    <div class="board-container">
+        <h2 class="board-title">АРХИВ <span>КОНТЕНТА</span></h2>
+        
+        <div class="library-nav">
+            <button class="lib-btn active" onclick="filterLib('money')">💰 Про кэш</button>
+            <button class="lib-btn" onclick="filterLib('horror')">😱 Хорроры</button>
+            <button class="lib-btn" onclick="filterLib('other')">📚 Чтиво</button>
+        </div>
+
+        <div class="board-grid">
+            <!-- КНИГИ ПРО БАБКИ (фундамент) -->
+            <div class="board-item money-item">
+                <div class="badge" style="background: #27ae60;">Кэш</div>
+                <h3>Олег Тиньков — Я такой как все</h3>
+                <p>История становления самого эпатажного банкира СНГ. Про бизнес в 90-е, пельмени, пиво и то, как строить бренды с нуля на драйве и дерзости.</p>
+                <a href="https://www.rulit.me/books/ya-takoj-kak-vse-read-10487-1.html" class="social-btn">Читать</a>
+            </div>
+            <div class="board-item money-item">
+                <div class="badge" style="background: #27ae60;">Кэш</div>
+                <h3>Наполеон Хилл — Думай и богатей</h3>
+                <p>Психология успеха. Книга о том, что богатство начинается с четкого желания и плана в твоей голове.</p>
+                <a href="https://www.litres.ru/book/napoleon-hill/dumay-i-bogatey-11808577/chitat-onlayn/" class="social-btn">Читать</a>
+            </div>
+            <div class="board-item money-item">
+                <div class="badge" style="background: #27ae60;">Кэш</div>
+                <h3>Джордж Клейсон — Самый богатый человек в Вавилоне</h3>
+                <p>Старейшие секреты богатства, изложенные в виде притч. Главный урок: «Сначала заплати себе» (откладывай минимум 10% от любого дохода).</p>
+                <a href="https://www.litres.ru/book/dzhorzh-semuel-kleyson/samyy-bogatyy-chelovek-v-vavilone-68620378/chitat-onlayn/" class="social-btn">Читать</a>
+            </div>
+               <div class="board-item money-item">
+                <div class="badge" style="background: #27ae60;">Кэш</div>
+                <h3>Роберт Грин — 48 законов власти</h3>
+                <p>Настольная книга для тех, кто хочет понимать интриги. Жесткие и циничные правила о том, как завоевывать доверие, скрывать намерения и манипулировать окружением.</p>
+                <a href="https://libcat.ru/knigi/starinnaya-literatura/64482-robert-grin-48-zakonov-vlasti.html" class="social-btn">Читать</a>
+            </div>
+
+            <!-- ХОРРОРЫ (фундамент) -->
+            <div class="board-item horror-item" style="display: none;">
+                <div class="badge" style="background: #c0392b;">Хоррор</div>
+                <h3>Вероника (Veronica, 2017)</h3>
+                <p>Испанский хоррор, основанный на реальных полицейских отчетах. Девчонка поиграла с доской Уиджа во время затмения и призвала сущность, которая начала кошмарить её семью.</p>
+                <a href="https://www.netflix.com/lv-ru/title/80109295" class="social-btn">Смотреть</a>
+            </div>
+            <div class="board-item horror-item" style="display: none;">
+                <div class="badge" style="background: #c0392b;">Хоррор</div>
+                <h3>Ужасающий 2 (Terrifier 2)</h3>
+                <p>Клоун Арт — новый король слэшеров. Он не говорит, он просто делает из людей фарш самым безумным и мясным способом.</p>
+                <a href="https://okko.tv/movie/terrifier-2?utm_referrer=https%3A%2F%2Fwww.google.com%2F&clientSessionId=19c67d7c-783d-7aaa-717c-1a7cb5dba90b&timeStart=1771268720600&sso=false" class="social-btn">Смотреть</a>
+            </div>
+            <div class="board-item horror-item" style="display: none;">
+                <div class="badge" style="background: #c0392b;">Хоррор</div>
+                <h3>Пустота (The Void, 2016)</h3>
+                <p>Обычная больница оказывается в осаде культистов в белых капюшонах, а внутри начинают открываться порталы в другие миры с тварями из щупалец.</p>
+                <a href="https://mn.lordfilm133.ru/filmy/11678-pustota-2016.html" class="social-btn">Смотреть</a>
+            </div>
+
+            <!-- ЧТИВО (фундамент) -->
+            <div class="board-item other-item vip-card" style="display: none;">
+                <div class="badge" style="background: #2980b9;">Мысли</div>
+                <h3>Мысли автора сайта.</h3>
+                <p>Настроение меняется каждый день, а дисциплина остается. Секрет успеха не в том, чтобы «гореть» идеей, а в том, чтобы делать своё дело даже когда лень, когда дождь и когда хочется просто залипнуть в видосы.</p>
+            </div>
+            <div class="board-item other-item vip-card" style="display: none;">
+                <div class="badge" style="background: #2980b9;">Мысли</div>
+                <h3>Мои мысли.</h3>
+                <p>Можно бесконечно жаловаться на плохой инет, низкий охват или плохих тиммейтов. Но от этого ничего не изменится. Либо ты принимаешь условия и ищешь выход, либо продолжаешь ныть, пока другие идут вперед. Выбор за тобой.</p>
+            </div>
+            <div class="board-item other-item vip-card" style="display: none;">
+                <div class="badge" style="background: #2980b9;">Мысли</div>
+                <h3>Запомни.</h3>
+                <p>Замечал, как 5 минут в соцсетях превращаются в 2 часа? Это твоя жизнь улетает в никуда. Если занятие не дает тебе денег, знаний или реального отдыха — это мусор, созданный чтобы отвлекать. Отсекай лишнее, пока не поздно.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="hero">
+        <h1>Тот самый паблик с мемами, мультиками, розыгрышами, стримами.</h1>
+        <p>Заходи, если хочешь хорошего времяпровождения.</p>
+    </section>
+
+<!-- ===== ИТОГИ 1 СЕЗОНА ЧЕРЕПАШЕК 2012 ===== -->
+<div class="season-summary">
+    <div class="summary-header">
+        <center>
+            <h3>ПОЧИТАЙ.</h3>
+        <span class="summary-tag">🐢 ЧЕРЕПАШКИ НИНДЗЯ. ИТОГИ 1 СЕЗОНА 2012.</span>
+        <h2>Начало легенды. Каким вышел первый раунд?</h2>
+         </center>
+    </div>
+       
+    <div class="summary-grid">
+        <!-- Карточка 1: Кто они теперь -->
+        <div class="summary-card">
+            <div class="card-icon">🥷</div>
+            <h3>КТО ОНИ ТЕПЕРЬ?</h3>
+            <p>Это уже не весёлые братья из 80-х. Это живые, дерзкие, ранимые подростки, которые только учатся быть командой.</p>
+            <ul>
+                <li>Леонардо — боится не справиться</li>
+                <li>Рафаэль — кулаки быстрее слов</li>
+                <li>Донателло — сердце убежища</li>
+                <li>Микеланджело — дух свободы</li>
+            </ul>
+        </div>
+
+        <!-- Карточка 2: Главный враг -->
+        <div class="summary-card">
+            <div class="card-icon">⚔️</div>
+            <h3>ГЛАВНЫЙ ВРАГ — НЕ ШРЕДДЕР</h3>
+            <p class="quote">«Настоящий враг — не тот, кто стоит напротив, а тот, кто живёт внутри тебя»</p>
+            <p>Братья ссорятся, расходятся, сомневаются. И именно Крэнг заставил их забыть обиды.</p>
+        </div>
+
+        <!-- Карточка 3: Крэнг -->
+        <div class="summary-card">
+            <div class="card-icon">🧠</div>
+            <h3>КРЭНГ. ДРУГОЙ. НОВЫЙ УРОВЕНЬ</h3>
+            <p>Перестал быть просто смешным мозгом в банке. Реальная угроза. Технологии. Технодром. Полномасштабная битва за Нью-Йорк.</p>
+        </div>
+
+        <!-- Карточка 4: Финал -->
+        <div class="summary-card">
+            <div class="card-icon">🎬</div>
+            <h3>ТОЧКА ВОЗВРАТА</h3>
+            <p>Впервые работают как спецотряд. Эйприл — не «девушка в беде». Кейси Джонс мелькает. Сплинтер теряет и находит себя.</p>
+            <span class="card-result">Они остались семьёй. Не идеальной. Но настоящей.</span>
+        </div>
+
+        <!-- Карточка 5: Итог -->
+        <div class="summary-card highlight-card">
+            <div class="card-icon">📦</div>
+            <h3>ПОЧЕМУ ЭТО ВАЖНО?</h3>
+            <p>✅ Доказал: Черепашки могут быть серьёзными, не теряя души</p>
+            <p>✅ Дал новую классику: дизайн, экшен, озвучка — уровень</p>
+            <p>✅ Подготовил почву для 2 сезона</p>
+            <div class="card-footer">1 сезон 2012 — это история взросления под звуки сюрикенов и запах пиццы</div>
+        </div>
+    </div>
+</div>
+<!-- ===== КОНЕЦ БЛОКА ИТОГОВ ===== -->
+    
+<section class="video-section">
+    <h2>Черепашки-ниндзя (2013) — Начало 2 сезона. Приятного просмотра. (Все новые серии выходят только на наших сайтах).</h2>
+    <div class="video-container">
+        
+        <!-- Серия 1 -->
+        <div class="video-card">
+            <h3>1 серия</h3>
+            <div class="player">
+   <iframe width="720" height="405" src="https://rutube.ru/play/embed/c742a23469457d875f95ed0a665bdceb/" style="border: none;" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+            </div>
+        </div>
+
+        <!-- Серия 2 -->
+        <div class="video-card">
+            <h3>2 серия</h3>
+            <div class="player">
+      <iframe width="720" height="405" src="https://rutube.ru/play/embed/cd73cfabaf3535082602b47ab1e98b08/" style="border: none;" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+            </div>
+        </div>
+
+        <!-- Серия 3 -->
+        <div class="video-card">
+            <h3>3 серия</h3>
+            <div class="player">
+<iframe width="720" height="405" src="https://rutube.ru/play/embed/883b13a315b3daeae1182d41d21695ff/" style="border: none;" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+            </div>
+        </div>
+
+        <!-- Серия 4 -->
+        <div class="video-card">
+            <h3>4 серия</h3>
+            <div class="player">
+<iframe width="720" height="405" src="https://rutube.ru/play/embed/c37cf4f4c43089fde91c6a42054d2e81/" style="border: none;" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+            </div>
+        </div>
+
+        <!-- Серия 5 -->
+        <div class="video-card">
+            <h3>5 серия</h3>
+            <div class="player">
+<iframe width="720" height="405" src="https://rutube.ru/play/embed/e0f35c6e6678cad94b13c37c22b94fd8/" style="border: none;" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+            </div>
+        </div>
+
+                <!-- Серия 6 -->
+        <div class="video-card">
+            <h3>6 серия</h3>
+            <div class="player">
+<iframe width="720" height="405" src="https://rutube.ru/play/embed/dd4e1a1329c01ef3fb55d259d7cc07d3/" style="border: none;" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+            </div>
+        </div>
+
+                <!-- Серия 7 -->
+        <div class="video-card">
+            <h3>7 серия</h3>
+            <div class="player">
+<iframe width="720" height="405" src="https://rutube.ru/play/embed/9f354828a73436ed8d77ba6bf308c6f7/" style="border: none;" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+            </div>
+        </div>
+
+                <!-- Серия 8 -->
+        <div class="video-card">
+            <h3>8 серия</h3>
+            <div class="player">
+<iframe width="720" height="405" src="https://rutube.ru/play/embed/769d96a94bd8c841509e9819524cbcf0/" style="border: none;" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+            </div>
+        </div>
+
+                <!-- Серия 9 -->
+        <div class="video-card">
+            <h3>9 серия</h3>
+            <div class="player">
+<iframe width="720" height="405" src="https://rutube.ru/play/embed/6919dfd988adaf843259e7fc5f8541f0/" style="border: none;" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+            </div>
+        </div>
+
+                <!-- Серия 10 -->
+        <div class="video-card">
+            <h3>10 серия</h3>
+            <div class="player">
+<iframe width="720" height="405" src="https://rutube.ru/play/embed/a1d3462e3b4b44dfa4a97cec46567413/" style="border: none;" allow="clipboard-write; autoplay" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+            </div>
+        </div>
+
+        <div class="donate-container">
+    <p>Поддержи черепашек на пиццу, чтобы серии выходили чаще!</p>
+ <!-- Кнопка -->
+<div class="donate-section">
+    <button id="openDonate" class="donate-button">🍕 ПОДДЕРЖАТЬ КАНАЛ</button>
+</div>
+
+<!-- Всплывающее окно (по умолчанию скрыто) -->
+<div id="donateModal" class="modal">
+    <div class="modal-content">
+        <span class="close-button">&times;</span>
+        <h2>Реквизиты на пиццу 🐢</h2>
+        <p>Чтобы Черепашки и дальше рубили злодеев, подкинь админам на хлеб (мин. сумма - 50 руб):</p>
+        
+        <div class="repro-item">
+            <strong>Номер карты:</strong>
+            <span class="copy-text">2202 2081 9401 3109</span>
+        </div>
+        
+        <div class="repro-item">
+            <strong>Крипта (USDT TRC20):</strong>
+            <span class="copy-text">TYXEMFJxHqaig3gSc6zNQzCMhnSbwbpt3x</span>
+        </div>
+
+        <p class="thanks">После доната от души, бро!</p>
+    </div>
+</div>
+
+</div>
+
+
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="social-links">
+        <a href="https://t.me/GamingJokesMemes" class="social-btn tg">Telegram</a>
+        <a href="https://www.tiktok.com/@unitgg01?_t=ZS-8z" class="social-btn tt">TikTok</a>
+        <a href="https://inlnk.ru/QwY62D" class="social-btn yt">YouTube</a>
+         <a href="https://www.twitch.tv/gamevorkyt123" class="social-btn tw">Twitch</a>
+    </div>
+    <p>&copy; 2026 ГЕЙмерские приколы. Все права защищены.</p>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
